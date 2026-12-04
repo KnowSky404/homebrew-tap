@@ -14,12 +14,9 @@ cask "pinora" do
 
   uninstall quit: "com.knowsky404.pinora"
 
-  preflight do
-    raise "Pinora requires macOS 12.3 or newer" if MacOS.version < MacOSVersion.new("12.3")
-  end
-
   caveats do
     <<~EOS
+      Pinora requires macOS 12.3 or later.
       Disable launch at login in Pinora before uninstalling.
     EOS
   end
